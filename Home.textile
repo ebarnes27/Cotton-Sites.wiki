@@ -6,7 +6,7 @@ Welcome to the Cotton-Sites wiki!
 
 • Multiple tools including a canopy reflectance model, geospatial tool for HTP data; and GIS – Kelly Thorp, USDA-ARS Maricopa: "https://github.com/kthorp":https://github.com/kthorp
 
-• LIDAR code for canopy mapping and boll counts – Andy French, USDA-ARS Maricopa: "https://github.com/anfrench/hello-world":https://github.com/anfrench/hello-world and some evapotranspiration routines listed at  "https://github.com/anfrench ":https://github.com/anfrench 
+• LIDAR code for canopy mapping and boll counts – Andy French, USDA-ARS Maricopa: "https://github.com/anfrench/hello-world":https://github.com/anfrench/hello-world and some evapotranspiration routines listed at:  "https://github.com/anfrench":https://github.com/anfrench 
 
 • Peanut example – Jason Ward, NCSU; Terry Griffin, KSU – Days suitable for field work: "https://github.com/advancedag/DSFW_Peanuts":https://github.com/advancedag/DSFW_Peanuts
 
