@@ -9,3 +9,5 @@ Welcome to the Cotton-Sites wiki!
 • LIDAR code for canopy mapping and boll counts – Andy French, USDA-ARS Maricopa: "https://github.com/anfrench/hello-world":https://github.com/anfrench/hello-world and some evapotranspiration routines listed at  "https://github.com/anfrench ":https://github.com/anfrench 
 
 • Peanut example – Jason Ward, NCSU; Terry Griffin, KSU – Days suitable for field work: "https://github.com/advancedag/DSFW_Peanuts":https://github.com/advancedag/DSFW_Peanuts
+
+• RFID tools for cotton module management from field to gin: "https://github.com/bohntech/":https://github.com/bohntech/
