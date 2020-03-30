@@ -1,0 +1,1 @@
+![Cotton Logo](https://github.com/ebarnes27/Cotton-Sites/blob/master/Cotton%20gin-label.jpg)
