@@ -11,3 +11,5 @@ Welcome to the Cotton-Sites wiki!
 • Peanut example – Jason Ward, NCSU; Terry Griffin, KSU – Days suitable for field work: "https://github.com/advancedag/DSFW_Peanuts":https://github.com/advancedag/DSFW_Peanuts
 
 • RFID tools for cotton module management from field to gin: "https://github.com/bohntech/":https://github.com/bohntech/
+
+• R Shiny script for cotton harvest machinery decisions; aka autonomous vs status quo: "https://github.com/spaceplowboy/autonomousCottonHarvest":https://github.com/spaceplowboy/autonomousCottonHarvest
