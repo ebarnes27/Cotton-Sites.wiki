@@ -1,8 +1,19 @@
 Welcome to the Cotton-Sites wiki!
 
+* ADAPT Cotton Plugins:
+  • Harvest data: "https://github.com/ADAPT/CottonHarvesterHIDFileImportPlugin":https://github.com/ADAPT/CottonHarvesterHIDFileImportPlugin
+  • Quality data: "https://github.com/ADAPT/CottonClassingDatabaseFileImportPlugin":https://github.com/ADAPT/CottonClassingDatabaseFileImportPlugin
+
+* Cotton Weeds Code - Deep learning models for classification of 15 common weeds in the southern U.S. cotton production systems: "https://github.com/derekabc/cottonweeds":https://github.com/derekabc/cottonweeds
+ • Related documentation: "https://arxiv.org/abs/2110.04960":https://arxiv.org/abs/2110.04960
+ • Image Database: "https://www.kaggle.com/yuzhenlu/cottonweedid15":https://www.kaggle.com/yuzhenlu/cottonweedid15
+
+* Weed image database out of Australia is at "https://weed-ai.sydney.edu.au/explore":https://weed-ai.sydney.edu.au/explore with the code used to create it available at "https://github.com/Weed-AI/Weed-AI":https://github.com/Weed-AI/Weed-AI
+
+* Open Weed Locator (OWL) - DIY weed detector - OWL integrates weed detection on a Raspberry Pi with a relay control board in a custom designed case so you can attach any 12V solenoid, relay, lightbulb or device for low-cost, simple and opensource site-specific weed control. "https://github.com/geezacoleman/OpenWeedLocator":https://github.com/geezacoleman/OpenWeedLocator
 • Plastic contamination detection – Mathew Pelletier, USDA-ARS Lubbock: "https://github.com/Cotton-Engineering":https://github.com/Cotton-Engineering
 
-• Robotic cotton harvest / machine visision – Kadeghe Fue and Glen Rains, University of Georgia – Tifton: "https://github.com/UGA-AgRobotics/cotton_picking_robot_vision":https://github.com/UGA-AgRobotics/cotton_picking_robot_vision
+• Robotic cotton harvest / machine vision – Kadeghe Fue and Glen Rains, University of Georgia – Tifton: "https://github.com/UGA-AgRobotics/cotton_picking_robot_vision":https://github.com/UGA-AgRobotics/cotton_picking_robot_vision
 
 • Multiple tools including a canopy reflectance model, geospatial tool for HTP data; and GIS – Kelly Thorp, USDA-ARS Maricopa: "https://github.com/kthorp":https://github.com/kthorp
 
