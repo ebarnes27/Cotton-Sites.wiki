@@ -17,6 +17,8 @@ Welcome to the Cotton-Sites wiki!
 
 • The TexCot22 dataset is a set of cotton crop video sequences for training and testing multi-object tracking methods (created without Cotton Incorporated funding) - see "https://dataverse.tdl.org/dataset.xhtmlpersistentId=doi:10.18738/T8/5M9NCI":https://dataverse.tdl.org/dataset.xhtmlpersistentId=doi:10.18738/T8/5M9NCI and the project page is "https://robotic-vision-lab.github.io/ntrack":https://robotic-vision-lab.github.io/ntrack.
 
+• Plant part segmentation and PlantCloud annotation tool and cotton plant part segmentation LiDAR data set links at "https://github.com/UGA-BSAIL/plant_3d_deep_learning":https://github.com/UGA-BSAIL/plant_3d_deep_learning
+
 • Multiple tools including a canopy reflectance model, geospatial tool for HTP data; and GIS – Kelly Thorp, USDA-ARS Maricopa: "https://github.com/kthorp":https://github.com/kthorp
 
 • LIDAR code for canopy mapping and boll counts – Andy French, USDA-ARS Maricopa: "https://github.com/anfrench/hello-world":https://github.com/anfrench/hello-world and some evapotranspiration routines listed at:  "https://github.com/anfrench":https://github.com/anfrench 
