@@ -15,7 +15,7 @@ Welcome to the Cotton-Sites wiki!
 
 • Robotic cotton harvest / machine vision – Kadeghe Fue and Glen Rains, University of Georgia – Tifton: "https://github.com/UGA-AgRobotics/cotton_picking_robot_vision":https://github.com/UGA-AgRobotics/cotton_picking_robot_vision
 
-• The TexCot22 dataset is a set of cotton crop video sequences for training and testing multi-object tracking methods (create without Cotton Incoporated funding): "https://dataverse.tdl.org/dataset.xhtml?persistentId=doi:10.18738/T8/5M9NCI": https://dataverse.tdl.org/dataset.xhtml?persistentId=doi:10.18738/T8/5M9NCI
+• The TexCot22 dataset is a set of cotton crop video sequences for training and testing multi-object tracking methods (create without Cotton Incorporated funding) - see "https://dataverse.tdl.org/dataset.xhtmlpersistentId=doi:10.18738/T8/5M9NCI":https://dataverse.tdl.org/dataset.xhtmlpersistentId=doi:10.18738/T8/5M9NCI
 
 • Multiple tools including a canopy reflectance model, geospatial tool for HTP data; and GIS – Kelly Thorp, USDA-ARS Maricopa: "https://github.com/kthorp":https://github.com/kthorp
 
