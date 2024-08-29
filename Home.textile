@@ -28,3 +28,5 @@ Welcome to the Cotton-Sites wiki!
 • RFID tools for cotton module management from field to gin: "https://github.com/bohntech/":https://github.com/bohntech/
 
 • R Shiny script for cotton harvest machinery decisions; aka autonomous vs status quo: "https://github.com/spaceplowboy/autonomousCottonHarvest":https://github.com/spaceplowboy/autonomousCottonHarvest
+
+• USDA GOSSYM model merge with 2Dsoil: "https://github.com/USDA-ARS-ACSL/GOSSYM-2DSOIL":https://github.com/USDA-ARS-ACSL/GOSSYM-2DSOIL
