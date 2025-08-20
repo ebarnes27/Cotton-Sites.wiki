@@ -13,7 +13,9 @@ Welcome to the Cotton-Sites wiki!
 * Cotton phenology images from Greece is at "https://github.com/Agri-Hub/cotton-phenology-dataset?tab=readme-ov-file":https://github.com/Agri-Hub/cotton-phenology-dataset?tab=readme-ov-file.
 
 * Open Weed Locator (OWL) - DIY weed detector - OWL integrates weed detection on a Raspberry Pi with a relay control board in a custom designed case so you can attach any 12V solenoid, relay, lightbulb or device for low-cost, simple and opensource site-specific weed control. "https://github.com/geezacoleman/OpenWeedLocator":https://github.com/geezacoleman/OpenWeedLocator
+
 • Plastic contamination detection – Mathew Pelletier, USDA-ARS Lubbock: "https://github.com/Cotton-Engineering":https://github.com/Cotton-Engineering
+* Training images for plastic contamination at a cotton gin stand. 6000 hand-classed images into one of four classes (cotton, empty-tray, plastic, hand-intrusion). "https://zenodo.org/records/12104349":https://zenodo.org/records/12104349
 
 • Robotic cotton harvest / machine vision – Kadeghe Fue and Glen Rains, University of Georgia – Tifton: "https://github.com/UGA-AgRobotics/cotton_picking_robot_vision":https://github.com/UGA-AgRobotics/cotton_picking_robot_vision
 
