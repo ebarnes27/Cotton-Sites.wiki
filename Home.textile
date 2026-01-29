@@ -12,6 +12,8 @@ Welcome to the Cotton-Sites wiki!
 
 * Cotton phenology images from Greece is at "https://github.com/Agri-Hub/cotton-phenology-dataset?tab=readme-ov-file":https://github.com/Agri-Hub/cotton-phenology-dataset?tab=readme-ov-file.
 
+* Python-based pipeline to translate cotton RGB field images to leaf greenness indices: "https://github.com/AminNasiri63/CottonPhenotypingPipeline":https://github.com/AminNasiri63/CottonPhenotypingPipeline.
+
 * Open Weed Locator (OWL) - DIY weed detector - OWL integrates weed detection on a Raspberry Pi with a relay control board in a custom designed case so you can attach any 12V solenoid, relay, lightbulb or device for low-cost, simple and opensource site-specific weed control. "https://github.com/geezacoleman/OpenWeedLocator":https://github.com/geezacoleman/OpenWeedLocator
 
 • Plastic contamination detection – Mathew Pelletier, USDA-ARS Lubbock: "https://github.com/Cotton-Engineering":https://github.com/Cotton-Engineering
