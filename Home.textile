@@ -40,3 +40,5 @@ Welcome to the Cotton-Sites wiki!
 • R Shiny script for cotton harvest machinery decisions; aka autonomous vs status quo: "https://github.com/spaceplowboy/autonomousCottonHarvest":https://github.com/spaceplowboy/autonomousCottonHarvest
 
 • USDA GOSSYM model merge with 2Dsoil: "https://github.com/USDA-ARS-ACSL/GOSSYM-2DSOIL":https://github.com/USDA-ARS-ACSL/GOSSYM-2DSOIL
+
+• Cotton Growing Degree Day Phenology Data Set: "https://dataverse.harvard.edu/dataset.xhtml;jsessionid=a18aafcfd63d0660a5e81193cd4b?persistentId=doi%3A10.7910%2FDVN%2FAXPN1U":https://dataverse.harvard.edu/dataset.xhtml;jsessionid=a18aafcfd63d0660a5e81193cd4b?persistentId=doi%3A10.7910%2FDVN%2FAXPN1U
